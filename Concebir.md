@@ -1,4 +1,4 @@
-#PACHAMAMA
+# PACHAMAMA
 
 ## 1. Diagrama espina de pescado
 ![diagrama de espina de pescado](https://user-images.githubusercontent.com/66491209/85151591-93b10580-b219-11ea-995b-59fed8e20d20.PNG)
