@@ -17,4 +17,9 @@ Hoy en día muchas personas no saben cómo cuidar las plantas que tienen en sus 
 ![Administradores](https://user-images.githubusercontent.com/66491209/85152090-34072a00-b21a-11ea-9d96-515136050b83.PNG)
 
 ## 4. Visión
-Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar, se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips, calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide su planta de una forma respectiva y reciba mensajes de motivación animándolos y concientizandolos de la importancia que es el cuidar de la naturaleza.
+![vision 1](https://user-images.githubusercontent.com/66491209/85169964-4ab97b00-b232-11ea-9096-382b77de8199.PNG)
+
+![vision 2](https://user-images.githubusercontent.com/66491209/85169974-4f7e2f00-b232-11ea-9794-4282aba2e23b.PNG)
+
+![vision 3](https://user-images.githubusercontent.com/66491209/85169985-55741000-b232-11ea-86c5-85a163c4423b.PNG)
+
