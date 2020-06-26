@@ -1,7 +1,7 @@
 # PACHAMAMA
 
 ## 1. Diagrama espina de pescado
-![diagrama de espina de pescado](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Diagrama%20espina%20de%20pescado.png?raw=true)
+![diagrama de espina de pescado](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Diagrama%20de%20espina%20de%20pescado.png?raw=true)
 
 ## 2. Declaración situación problema
 Hoy en día las personas no están consientes de el cuidado requerido para las plantas
