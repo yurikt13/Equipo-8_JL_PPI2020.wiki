@@ -4,15 +4,56 @@
 ![diagrama de espina de pescado](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Diagrama%20espina%20de%20pescado.png?raw=true)
 
 ## 2. Declaración situación problema
-Hoy en día muchas personas no saben cómo cuidar las plantas que tienen en sus hogares ya que creen que estas solamente necesitan agua y luz del sol para poder vivir, Sin embargo, no saben qué plantas necesitan agua o luz de sol ya que hay plantas las cuales no necesitan una de estas dos cosas para poder vivir y crecer, un ejemplo sería el cactus, este no necesita mucha agua para vivir porque todos los nutrientes los obtiene de la tierra y la luz del sol, pero cuando una persona compra un cactus cree que hay que regarle bastante agua y dejarlo mucho tiempo en la luz del sol y no es así, pero las personas no saben esto. También no saben que la tierra juega un papel muy importante porque esta es la que le ayuda a la planta a crecer sana y fuerte, si la planta no se adapta a la tierra, esta no crecerá y morirá en cuestión de días, y no importa cuánta agua le riegue o cuánta luz de sol le ponga, no servirá porque la tierra no le sirve. Además, las persona no saben que teniendo una planta en su vivienda pueden ayudar la eliminación de la huella de carbono en la ciudad. Es por eso que la problemática principal de nuestro proyecto es la poca información que tienen las personas sobre las plantas.
+Hoy en día las personas no están consientes de el cuidado requerido para las plantas
+de su entorno a falta de desinformación sobre el cuidado de estas, no tienen una larga
+vida o si la tienen no florecen de la manera correcta a causa del poco cuidado dado
+a estas al igual que explicar todas las ventajas que tenemos al tener una planta con
+buen cuidado en nuestros hogares para la eliminación de la huella de carbono en nuestros
+hogares
 
-## 3. Descripción de los Interesados
-![Usuarios](https://user-images.githubusercontent.com/66491209/85151780-d246c000-b219-11ea-813d-38ca89dca0aa.PNG)
-![Administradores](https://user-images.githubusercontent.com/66491209/85152090-34072a00-b21a-11ea-9d96-515136050b83.PNG)
+## Descripción de los interesados
+<table>
+<tr>
+<td>Nombre</td>
+<td>Función</td>
+<td>Relevancia</td>
+<td>Contacto</td>
+<td>Responsabilidad</td>
+<td>conocimientos</td>
+<td>Rol en el sistema</td>
+<td>Disponibilidad</td>
+<td>Objetivos</td>
+</tr>
+<tr>
+<td>Profesora</td>
+<td>Usuario</td>
+<td>Alta</td>
+<td></td>
+<td>Hacer un buen uso de la aplicación
+ para que puedan cuidar muy bien sus plantas</td>
+<td>En la página los usuarios pueden ver consejos y tips para que la persona pueda cuidar sus plantas, 
+de esta forma cuando la persona tenga problemas con sus plantas sepa que 
+hay que hacer y cómo hacerlo</td>
+<td>Docente de la Javiera Londoño</td>
+<td>Disponibilidad dependiente del usuario</td>
+<td>Conocer más sobre las plantas y
+transmitir estos conocimientos a los
+demás, para que las personas con plantas
+sepan como cuidarlas de una forma organizada
+y cronológica</td>
+</tr>
+## Visión del Producto 
+<table>
+<tr>
+<td>Visión: 
+Visión, nuestro proyecto a futuro quiere llegar a ser uno de los 
+mayores influenciadores en el cuidado de 
+las plantas que cada persona que tiene una planta en su hogar y
+ no sepa los cuidados necesarios para ésta opté por usar nuestro app, 
+llamada pachamama nuestra aplicación brindara servicios 
+que muchas otras no permiten, como un calendario de día de riegos, 
+una alarma que avisa el día que es, recordatorio para sacar al sol 
+tu planta, cantidad adecuada para el riego de la planta teniendo en 
+cuanta la planta se tiene ya que todas no necesitan los mismos cuidados </td>
+</tr>
 
-## 4. Visión
-![vision 1](https://user-images.githubusercontent.com/66491209/85169964-4ab97b00-b232-11ea-9096-382b77de8199.PNG)
-
-![vision 2](https://user-images.githubusercontent.com/66491209/85169974-4f7e2f00-b232-11ea-9794-4282aba2e23b.PNG)
-
-![vision 3](https://user-images.githubusercontent.com/66491209/85169985-55741000-b232-11ea-86c5-85a163c4423b.PNG)
