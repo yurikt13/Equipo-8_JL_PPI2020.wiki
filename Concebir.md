@@ -6,11 +6,7 @@
 
 ## 2. Declaración situación problema
 Hoy en día las personas no están consientes de el cuidado requerido para las plantas
-de su entorno a falta de desinformación sobre el cuidado de estas, no tienen una larga
-vida o si la tienen no florecen de la manera correcta a causa del poco cuidado dado
-a estas al igual que explicar todas las ventajas que tenemos al tener una planta con
-buen cuidado en nuestros hogares para la eliminación de la huella de carbono en nuestros
-hogares
+de su entorno a falta de desinformación sobre el cuidado de estas
 <br>
 
 ## 3. Identificación de los interesados
@@ -66,24 +62,20 @@ Darle al usuario acceso a servicios como calendarios y recordatorios para formar
 Brindar herramientas para un buen cuidado de las plantas.
 
 
-Disminuir la falta de compromiso con el respectivo cuidado de sus plantas.
+Disminuir la falta de compromiso con el cuidado de sus plantas.
 
 
-Motivar a los servidores a darle un buen cuidado de sus plantas, informándoles lo importante que es la naturaleza para todos.
+Motivar a los servidores a darle un buen cuidado a sus plantas, informándoles lo importante que es la naturaleza para todos.
 
 
-Mejorar la calidad de información que los servidores tienen de sus plantas para darles mejor cuidado dependiendo a cada una.</td>
+Mejorar la calidad de información que los usuarios obtienen, para así brindar un mejor cuidado dependiendo de cada tipo de planta.
+
+El usuario puede dar recomendaciones, compartiendo sus experiencias con otros usuarios.
+</td>
 
 </tr>
 </table>
 <br>
 
 ## 4. Visión del Producto 
-Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar,
-se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips,
-calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A
-diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no
-solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide su planta de
-una forma respectiva y reciba mensajes de motivación animandolos y concientizandolos de la
-importancia que es el cuidar de la naturaleza, además ofrecemos un espacio donde puede interactuar con otros 
-usuarios compartiendo sus ideas y experiencias.
+Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar, se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips, calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide de su planta y reciba mensajes de motivación animandolos y concientizandolos de la importancia que es el cuidar de la naturaleza. Además ofrecemos un espacio donde puede interactuar con otros usuarios compartiendo sus ideas y experiencias.
