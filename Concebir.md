@@ -5,8 +5,7 @@
 <br>
 
 ## 2. Declaración situación problema
-Hoy en día las personas no están consientes de el cuidado requerido para las plantas
-de su entorno a falta de desinformación sobre el cuidado de estas
+El desconocimiento en el cuidado de las plantas es una problemática social muy común que se ve hoy en día. Muchas personas pretenden en cuidar de una planta, sin tener los conocimientos básicos o una disciplina contante en su cuidado,
 <br>
 
 ## 3. Identificación de los interesados
@@ -70,7 +69,7 @@ Motivar a los servidores a darle un buen cuidado a sus plantas, informándoles l
 
 Mejorar la calidad de información que los usuarios obtienen, para así brindar un mejor cuidado dependiendo de cada tipo de planta.
 
-El usuario puede dar recomendaciones, compartiendo sus experiencias con otros usuarios.
+El usuario puede dar recomendaciones, compartiendo sus experiencias, generando así retroalimentación entre los usuarios.
 </td>
 
 </tr>
@@ -78,4 +77,4 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias con otros us
 <br>
 
 ## 4. Visión del Producto 
-Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar, se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips, calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide de su planta y reciba mensajes de motivación animandolos y concientizandolos de la importancia que es el cuidar de la naturaleza. Además ofrecemos un espacio donde puede interactuar con otros usuarios compartiendo sus ideas y experiencias.
+Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar, se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips, calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide de su planta y reciba mensajes de motivación animándolos y concientizandolos de la importancia que es el cuidar de la naturaleza. Además ofrecemos un espacio donde puede interactuar con otros usuarios compartiendo sus ideas y experiencias.
