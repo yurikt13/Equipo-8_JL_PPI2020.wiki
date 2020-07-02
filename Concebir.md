@@ -5,7 +5,7 @@
 <br>
 
 ## 2. Declaración situación problema
-El desconocimiento en el cuidado de las plantas es una problemática social muy común que se ve hoy en día. Muchas personas pretenden en cuidar de una planta, sin tener los conocimientos básicos o una disciplina contante en su cuidado,debido a esto la planta no tiene una larga vida o si la tiene no florece, las personas no saben las ventajas que tienen al tener una planta bien cuidada ya que estas pueden ser utilizadas para hacer hacer remedios curativos y también ayudan a reducir la huella de carbono en nuestros hogares.    
+El desconocimiento en el cuidado de las plantas es una problemática social muy común que se ve hoy en día. Muchas personas pretenden en cuidar de una planta, sin tener los conocimientos básicos o una disciplina contante en su cuidado,debido a esto la planta no tiene una larga vida o si la tiene no florece. Las personas no son conscientes de las ventajas que se obtienen al tener una planta, debido a que ayudan a reducir la huella de carbono en nuestros hogares.    
 <br>
 
 ## 3. Identificación de los interesados
