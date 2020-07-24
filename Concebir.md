@@ -18,9 +18,9 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 
 <tr>
 <td>
-**Usuarios**
+*Usuarios*
 
-**Administradores del sistema**
+*Administradores del sistema*
 </td>
 <td>
 * Profesores
