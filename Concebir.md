@@ -9,6 +9,12 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 <br>
 
 ## 3. Identificación de los interesados
+* Profesores
+* Estudiantes
+* Amas de casa
+<br>
+
+## 4. Descripción de los interesados
 <table>
 <tr>
 <td>Nombre</td>
@@ -23,7 +29,7 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 </tr>
 
 <tr>
-<td>Profesora</td>
+<td>Profesores</td>
 <td>Usuario</td>
 <td>Alta</td>
 <td></td>
