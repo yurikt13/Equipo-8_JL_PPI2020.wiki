@@ -49,28 +49,19 @@ Instituciones,
 </tr>
 
 <tr>
-<td>Profesores</td>
-<td>Usuario</td>
+<td>Usuarios</td>
+<td>Usuarios</td>
 <td>Alta</td>
 <td></td>
 <td>Hacer un buen uso de la aplicación
 para que pueda cuidar muy bien sus
 plantas.</td>
-<td>Esta persona debe conocer lo básico
-de las plantas como: ¿Qué necesitan
-para crecer?, ¿Con que frecuencia se
-les hecha agua? y ¿Cada cuanto las
-debe cambiar de lugar?, sabiendo esto
-las plantas podrán crecer sanas y
-fuertes.</td>
-<td>Docente de la Javiera Londoño</td>
+<td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
+<td>Usuario que va a hacer uso del aplicativo</td>
 <td>Disponibilidad dependiente del
 usuario</td>
-<td>Conocer más sobre las plantas y
-transmitir estos conocimientos a los
-demás, para que las personas con
-plantas sepan como cuidarlas de una
-forma organizada y cronológica.</td>
+<td>Adquirir conocimientos sobre el cuidado que requieren las plantas, informar sobre como cuidarlas de una forma organizada y cronológica, y compartir los conocimientos de unos usuarios con otros.
+</td>
 </tr>
 </table>
 <br>
