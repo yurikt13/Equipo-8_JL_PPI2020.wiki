@@ -18,19 +18,18 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 
 <tr>
 <td>
-*Usuarios*
-
-*Administradores del sistema*
+Usuarios
+Administradores del sistema
 </td>
 <td>
-* Profesores
-* Estudiantes
-* Amas de casa
+Profesores
+Estudiantes
+Amas de casa
 </td>
 <td>
-* Instituciones
-* Hogares
-* Entidades de cuidado del medio ambiente
+Instituciones
+Hogares
+Entidades de cuidado del medio ambiente
 </td>
 </tr>
 <br>
