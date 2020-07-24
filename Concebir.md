@@ -9,29 +9,8 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 <br>
 
 ## 3. Identificación de los interesados
-<table>
-<tr>
-<td>Personas que utilizaran el sistema</td>
-<td>Personas interesadas en el sistema</td>
-<td>Entidades</td>
-</tr>
-
-<tr>
-<td>
-Usuarios,
- Administradores del sistema.
-</td>
-<td>
-Profesores,
- Estudiantes,
- Amas de casa.
-</td>
-<td>
-Instituciones,
- Hogares,
- Entidades de cuidado del medio ambiente.
-</td>
-</tr>
+* Usuarios
+* Administradores del sistema
 <br>
 
 ## 4. Descripción de los interesados
@@ -50,12 +29,42 @@ Instituciones,
 
 <tr>
 <td>Usuarios</td>
-<td>Usuarios</td>
+<td>Usuario</td>
 <td>Alta</td>
 <td></td>
 <td>Hacer un buen uso de la aplicación
 para que pueda cuidar muy bien sus
 plantas.</td>
+<td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
+<td>Usuario que va a hacer uso del aplicativo</td>
+<td>Disponibilidad dependiente del
+usuario</td>
+<td>Adquirir conocimientos sobre el cuidado que requieren las plantas, informar sobre como cuidarlas de una forma organizada y cronológica, y compartir los conocimientos de unos usuarios con otros.
+</td>
+</tr>
+
+<tr>
+<td>Usuarios</td>
+<td>Usuario</td>
+<td>Alta</td>
+<td></td>
+<td>Hacer un buen uso de la aplicación
+para que pueda cuidar muy bien sus
+plantas.</td>
+<td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
+<td>Usuario que va a hacer uso del aplicativo</td>
+<td>Disponibilidad dependiente del
+usuario</td>
+<td>Adquirir conocimientos sobre el cuidado que requieren las plantas, informar sobre como cuidarlas de una forma organizada y cronológica, y compartir los conocimientos de unos usuarios con otros.
+</td>
+</tr>
+
+<tr>
+<td>Administradores del sistema</td>
+<td>Ayudar al buen funcionamiento del aplicativo web</td>
+<td>Alta</td>
+<td></td>
+<td>Hacer un buen uso de la aplicación para que pueda cuidar muy bien sus plantas.</td>
 <td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
 <td>Usuario que va a hacer uso del aplicativo</td>
 <td>Disponibilidad dependiente del
