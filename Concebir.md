@@ -9,9 +9,29 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 <br>
 
 ## 3. Identificación de los interesados
+<table>
+<tr>
+<td>Personas que utilizaran el sistema</td>
+<td>Personas interesadas en el sistema</td>
+<td>Entidades</td>
+</tr>
+
+<tr>
+<td>
+* Usuarios
+* Administradores del sistema
+</td>
+<td>
 * Profesores
 * Estudiantes
 * Amas de casa
+</td>
+<td>
+* Instituciones
+* Hogares
+* Entidades de cuidado del medio ambiente
+</td>
+</tr>
 <br>
 
 ## 4. Descripción de los interesados
