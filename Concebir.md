@@ -9,7 +9,45 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 <br>
 
 ## 3. Identificación de los interesados
+<table>
+<tr>
+<td>Nombre</td>
+<td>Función</td>
+<td>Relevancia</td>
+<td>Contacto</td>
+<td>Responsabilidades</td>
+<td>Conocimientos</td>
+<td>Rol en el sistema</td>
+<td>Disponibilidad</td>
+<td>Objetivos</td>
+</tr>
 
+<tr>
+<td>Profesora</td>
+<td>Usuario</td>
+<td>Alta</td>
+<td></td>
+<td>Hacer un buen uso de la aplicación
+para que pueda cuidar muy bien sus
+plantas.</td>
+<td>Esta persona debe conocer lo básico
+de las plantas como: ¿Qué necesitan
+para crecer?, ¿Con que frecuencia se
+les hecha agua? y ¿Cada cuanto las
+debe cambiar de lugar?, sabiendo esto
+las plantas podrán crecer sanas y
+fuertes.</td>
+<td>Docente de la Javiera Londoño</td>
+<td>Disponibilidad dependiente del
+usuario</td>
+<td>Conocer más sobre las plantas y
+transmitir estos conocimientos a los
+demás, para que las personas con
+plantas sepan como cuidarlas de una
+forma organizada y cronológica.</td>
+</tr>
+</table>
+<br>
 
 ## 4. Visión del Producto 
 Es un servicio para las personas que tengan problemas en como cuidar su planta en el hogar, se llama Pachamama y es un tipo de producto que le dará acceso a varios servicios como tips, calendarios y recordatorios que le permitirá tener una disciplina en el cuidado de su planta. A diferencia de otras plataformas que solo le ofrecen poca información, nuestro producto no solo le ofrece eso, también le ayuda a que por medio de retos diarios usted cuide de su planta y reciba mensajes de motivación animándolos y concientizandolos de la importancia que es el cuidar de la naturaleza. Además ofrecemos un espacio donde puede interactuar con otros usuarios compartiendo sus ideas y experiencias.
