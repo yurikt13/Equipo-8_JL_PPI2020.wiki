@@ -5,12 +5,12 @@
 <br>
 
 ## 2. Declaración situación problema
-El desconocimiento en el cuidado de las plantas es una problemática social muy común que se ve hoy en día. Muchas personas pretenden en cuidar de una planta, sin tener los conocimientos básicos o una disciplina contante en su cuidado, debido a esto la planta no tiene una larga vida o si la tiene no florece. Las personas no son conscientes de las ventajas que se obtienen al tener una planta, debido a que ayudan a reducir la huella de carbono en nuestros hogares.    
+El desconocimiento en el cuidado de las plantas es una problemática social muy común que se ve hoy en día. Muchas personas pretenden en cuidar de una planta, sin tener los conocimientos básicos o una disciplina constante en su cuidado, debido a esto la planta no tiene una larga vida o si la tiene no florece. También hay que tener en cuenta que las personas no son conscientes de las ventajas que se obtienen al tener una planta, debido a que ayudan a reducir la huella de carbono en nuestros hogares.    
 <br>
 
 ## 3. Identificación de los interesados
 * Usuarios
-* Administradores del sistema
+* Desarrolladores del sistema
 * Hackers
 <br>
 
@@ -42,31 +42,33 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 </tr>
 
 <tr>
-<td>Administradores del sistema</td>
-<td>Contribuir al buen funcionamiento de la aplicación</td>
+<td>Liceth Becerra Pérez.
+Andrés Orozco Cano.
+Ronaldo Andrés Bautista Ruiz.
+Yuri Alejandra Monroy Bautista.</td>
+<td>Desarrolladores del sistema.</td>
 <td>Alta</td>
-<td></td>
-<td>Estar al pendiente de las sugerencias de los usuarios para así tener el aplicativo web actualizado y mejorado.</td>
+<td>licethperezjk@gmail.com
+andresfelipeorozcocano@gmail.com
+ronaldoandres1124@gmail.com
+bangtantaejunk@gmail.com</td>
+<td>Contribuir al desarrollo del aplicativo web.</td>
 <td>Debe tener claro los conocimientos básico que se requieren el cuidar de las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
-<td>Usuario que va a hacer uso del aplicativo</td>
-<td>Disponibilidad dependiente del
-usuario</td>
-<td>Adquirir conocimientos sobre el cuidado que requieren las plantas, informar sobre como cuidarlas de una forma organizada y cronológica, y compartir los conocimientos de unos usuarios con otros.
-</td>
+<td>Desarrollador.</td>
+<td>Siempre.</td>
+<td>Desarrollar un aplicativo web que permita el buen cuidado y manejo de las plantas en los hogares de nuestros usuarios. Ofreciendo varios servicios como tips, información, calendarios y recordatorios que nos permita generar disciplina y responsabilidad al cuidar nuestra planta.</td>
 </tr>
 
 <tr>
-<td>Administradores del sistema</td>
-<td>Ayudar al buen funcionamiento del aplicativo web</td>
+<td>Hackers.</td>
+<td>Hacker.</td>
 <td>Alta</td>
-<td></td>
-<td>Hacer un buen uso de la aplicación para que pueda cuidar muy bien sus plantas.</td>
-<td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
-<td>Usuario que va a hacer uso del aplicativo</td>
-<td>Disponibilidad dependiente del
-usuario</td>
-<td>Adquirir conocimientos sobre el cuidado que requieren las plantas, informar sobre como cuidarlas de una forma organizada y cronológica, y compartir los conocimientos de unos usuarios con otros.
-</td>
+<td>Comúnmente no hay</td>
+<td>Descubrir alguna vulnerabilidad en el sistema para así poder atacar.</td>
+<td>Tener unas bases sólidas de programación, complementada con redes y firewall.</td>
+<td>Usuario que va a hacer uso del aplicativo web.</td>
+<td>Cada que crea conveniente atacar al sistema.</td>
+<td>Ingresar a redes o sistemas seguros ya sea para destruir los datos y hacerlas inutilizables para aquellos que tengan acceso autorizado, o robar el código para apropiarse de la idea del proyecto.</td>
 </tr>
 </table>
 <br>
