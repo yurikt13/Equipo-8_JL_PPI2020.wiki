@@ -104,7 +104,7 @@ No tener información de como cuidar la planta.
 Debido a otras labores se le olvida el cuidar de su planta y no tiene quien se lo recuerde.
 
 
-No sabe los momentos en los cuales prodría cambiar de lugar a su planta.
+No saber los momentos en los cuales prodría cambiar de lugar a su planta.
 
 
 No saber que químicos o sustancias son buenos para ellas.</td>
