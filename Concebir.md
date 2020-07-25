@@ -11,6 +11,7 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 ## 3. Identificación de los interesados
 * Usuarios
 * Administradores del sistema
+* Hackers
 <br>
 
 ## 4. Descripción de los interesados
