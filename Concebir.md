@@ -30,7 +30,7 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 
 <tr>
 <td>Usuarios</td>
-<td>Usuario.</td>
+<td>Usuario</td>
 <td>Alta</td>
 <td></td>
 <td>Hacer un buen uso del aplicativo y utilizar de forma habitual.</td>
@@ -60,8 +60,8 @@ bangtantaejunk@gmail.com</td>
 </tr>
 
 <tr>
-<td>Hackers.</td>
-<td>Hacker.</td>
+<td>Hackers</td>
+<td>Hacker</td>
 <td>Alta</td>
 <td>Comúnmente no hay</td>
 <td>Descubrir alguna vulnerabilidad en el sistema para así poder atacar.</td>
@@ -96,9 +96,20 @@ Es un servicio para las personas que tengan problemas en como cuidar su planta e
 
 * **Amas de casa:** Madres que en sus hogares quieren comenzar o continuar con cuidar sus plantas.
 
-* **Estudiantes que les interese:** Estudiantes o jóvenes que quieren comenzar a informarse sobre la importancia del cuidar del medio ambiente, y quieren aportar.
+* **Estudiantes:** Estudiantes o jóvenes que quieren comenzar a informarse sobre la importancia del cuidar del medio ambiente, y quieren aportar.
 
-* **Profesores que les interese:** Profesores u docentes de la institución que están interesados en nuestro proyecto y quieren participar aplicandolo.</td>
+* **Profesores:** Profesores u docentes de la institución que están interesados en nuestro proyecto y quieren participar aplicandolo.
+
+* **Desarrolladores del sistema:** Grupo de estudiantes se encargaran de desarrollar el software.
+
+* **Hackers:** Personas o grupos de personas empeñados en descubrir alguna vulnerabilidad en el sistema para así poder atacar.
+
+* **Instituciones:** Politécnico Jaime Isaza Cadavid y I. E. Javiera Londoño interesados en darnos una formación para poder desarrollar el sistema.
+
+* **Entidades de cuidado del medio ambiente:** Entidades públicas o privadas que estén interesadas en hacer uso de nuestro aplicativo web.
+</td>
+
+
 <td>
 
 No tener información de como cuidar la planta.
@@ -107,35 +118,52 @@ No tener información de como cuidar la planta.
 Debido a otras labores se le olvida el cuidar de su planta y no tiene quien se lo recuerde.
 
 
-No saber los momentos en los cuales prodría cambiar de lugar a su planta.
+No saber los momentos en los cuales podría cambiar de lugar a su planta.
 
 
 No saber que químicos o sustancias son buenos para ellas.</td>
 
+
 <td>
 
+ 
 Permitir al usuario tener información respectiva de como cuidar su planta.
 
 
-Permitir al usuario tips y recomendación que son buenas para el cuidado de su planta.
+ 
+Brindar al usuario tips y recomendación que son buenas para el cuidado de su planta.
 
 
-Darle al usuario acceso a servicios como calendarios y recordatorios para formar un buen control de su planta.</td>
+ 
+Darle al usuario acceso a servicios como calendarios y recordatorios para formar un buen control de su planta.
+
+
+
+Permitirle al usuario interactuar con demás usuarios compartiendo sus recomendaciones y experiencias en el cuidado de las plantas
+
+
 
 <td>
 
 Brindar herramientas para un buen cuidado de las plantas.
 
 
+ 
 Disminuir la falta de compromiso con el cuidado de sus plantas.
 
 
+ 
 Motivar a los servidores a darle un buen cuidado a sus plantas, informándoles lo importante que es la naturaleza para todos.
 
 
+ 
 Mejorar la calidad de información que los usuarios obtienen, para así brindar un mejor cuidado dependiendo de cada tipo de planta.
 
+
+ 
 El usuario puede dar recomendaciones, compartiendo sus experiencias, generando así retroalimentación entre los usuarios.
+
+
 </td>
 
 </tr>
