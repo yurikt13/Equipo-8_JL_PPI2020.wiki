@@ -1,4 +1,4 @@
-## Historias de usuarios y criterios de aceptación
+# Historias de usuarios y criterios de aceptación
 <table>
 <tr>
 <td>Historias de usuarios</td>
@@ -112,7 +112,7 @@
 </table>
 <br>
 
-## Mapa de historias de usuarios
+# Mapa de historias de usuarios
 ![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuarios.png?raw=true)
 <br>
 
@@ -122,7 +122,8 @@
 <br>
 <br>
 
-## Flujo de tareas
+
+# Flujo de tareas
 ![Flujo de tareas1](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas1.png?raw=true)
 <br>
 <br>
@@ -144,5 +145,5 @@
 <br>
 
 
-## Prototipo de alta fidelidad
+# Prototipo de alta fidelidad
 <br>
