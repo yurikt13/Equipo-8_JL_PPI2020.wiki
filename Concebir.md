@@ -53,10 +53,10 @@ andresfelipeorozcocano@gmail.com
 ronaldoandres1124@gmail.com
 bangtantaejunk@gmail.com</td>
 <td>Contribuir al desarrollo del aplicativo web.</td>
-<td>Debe tener claro los conocimientos básico que se requieren el cuidar de las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con que frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
+<td>Estas personas deben conocer lo básico de las plantas como: ¿Qué necesitan para crecer?, ¿Con qué frecuencia se les hecha agua? y ¿Cada cuanto se les debe cambiar de lugar?.Además de tener conocimientos en la programación y en cómo desarrollar el aplicativo.</td>
 <td>Desarrollador.</td>
 <td>Siempre.</td>
-<td>Desarrollar un aplicativo web que permita el buen cuidado y manejo de las plantas en los hogares de nuestros usuarios. Ofreciendo varios servicios como tips, información, calendarios y recordatorios que nos permita generar disciplina y responsabilidad al cuidar nuestra planta.</td>
+<td>Desarrollar un aplicativo web que permita el buen cuidado y manejo de las plantas en los hogares de nuestros usuarios. Ofreciendo varios servicios como tips, información, calendarios y recordatorios que nos permita generar disciplina y responsabilidad al cuidar de su planta.</td>
 </tr>
 
 <tr>
