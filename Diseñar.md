@@ -125,14 +125,20 @@
 ## Flujo de tareas
 ![Flujo de tareas1](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas1.png?raw=true)
 <br>
+<br>
+
 ![Flujo de tareas2](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas2.png?raw=true)
 <br>
+
 ![Flujo de tareas3](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas3.png?raw=true)
 <br>
+
 ![Flujo de tareas4](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas4.png?raw=true)
 <br>
+
 ![Flujo de tareas5](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Flujo%20de%20tareas5.png?raw=true)
 <br>
+
 
 ## Prototipo de alta fidelidad
 <br>
