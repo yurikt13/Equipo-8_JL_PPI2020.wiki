@@ -117,7 +117,7 @@
 <br>
 
 ## Cuadro de objetos aplicando la metodología OOUX
-![cuadro de objetos1](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/cuadro%20de%20objetos1.png?raw=true)
+![cuadro de objetos1](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/cuadro%20de%20objetosOne.png?raw=true)
 ![cuadro de objetos2](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/cuadro%20de%20objetos2.png?raw=true)
 <br>
 
