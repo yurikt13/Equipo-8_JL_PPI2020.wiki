@@ -116,7 +116,7 @@
 ![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuarios.png?raw=true)
 <br>
 
-## Cuadro de objetos aplicando la metodología OOUX
+# Cuadro de objetos aplicando la metodología OOUX
 ![cuadro de objetos1](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/cuadro%20de%20objetosOne.png?raw=true)
 ![cuadro de objetos2](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/cuadro%20de%20objetos2.png?raw=true)
 <br>
@@ -146,4 +146,4 @@
 
 
 # Prototipo de alta fidelidad
-<br>
+https://marvelapp.com/prototype/2474255g
