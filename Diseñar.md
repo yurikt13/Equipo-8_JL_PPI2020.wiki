@@ -113,7 +113,7 @@
 
 
 ## Mapa de historias de usuarios
-![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuarios%20off.png?raw=true)
+![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_LJ_PPI2020/blob/master/Mapa%20de%20historias%20de%20usuarios.png?raw=true)
 Mapa de historias de usuarios.png
 
 ## Cuadro de objetos aplicando la metodología OOUX
