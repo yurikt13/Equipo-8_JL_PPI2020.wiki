@@ -40,6 +40,7 @@ Entonces podremos compartir nuestras opiniones con los demás usuarios para así
 
 <tr>
 <td>
+
 **Como** usuario registrado
 
 **Quiero** acceder al recordatorio
@@ -56,6 +57,7 @@ Entonces podrá revisar el progreso de la planta al paso de los días.
 
 <tr>
 <td>
+
 **Como** usuario registrado
 
 **Quiero** acceder a mi cuenta
@@ -72,6 +74,7 @@ Entonces podrá cuidar de su planta de una manera óptima y segura
 
 <tr>
 <td>
+
 **Como** usuario registrado
 
 **Quiero** ingresar una planta nueva
