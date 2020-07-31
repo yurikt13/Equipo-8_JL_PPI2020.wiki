@@ -23,9 +23,12 @@ Entonces podrá acceder a todos los servicios que ofrece el sistema.</td>
 
 <tr>
 <td>
-Yo como usuario registrado
-Quiero acceder al foro
-Para poder compartir mi opinión con la de los demás.
+
+**Como** usuario registrado
+
+**Quiero** acceder al foro
+
+**Para** poder compartir mi opinión con la de los demás.
 </td>
 <td>
 Dado a que hay muchos usuarios que quieren compartir sus experiencias 
@@ -37,8 +40,10 @@ Entonces podremos compartir nuestras opiniones con los demás usuarios para así
 
 <tr>
 <td>
-Yo **como** usuario registrado
+**Como** usuario registrado
+
 **Quiero** acceder al recordatorio
+
 **Para** revisar el progreso de la planta al paso de los días
 </td>
 <td>
@@ -51,9 +56,11 @@ Entonces podrá revisar el progreso de la planta al paso de los días.
 
 <tr>
 <td>
-Yo como usuario registrado
-Quiero acceder a mi cuenta
-Para revisar mi progreso.
+**Como** usuario registrado
+
+**Quiero** acceder a mi cuenta
+
+**Para** revisar mi progreso.
 </td>
 <td>
 Dado a que el usuario está registrado
@@ -65,9 +72,11 @@ Entonces podrá cuidar de su planta de una manera óptima y segura
 
 <tr>
 <td>
-Yo como usuario registrado
-Quiero ingresar una planta nueva
-Para  que el sistema me recuerde cuidarla.
+**Como** usuario registrado
+
+**Quiero** ingresar una planta nueva
+
+**Para**  que el sistema me recuerde cuidarla.
 </td>
 <td>
 Dado a que los usuarios registrados tienen acceso a varios servicios
