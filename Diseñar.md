@@ -110,6 +110,7 @@
 </tr>
 
 </table>
+
 ## Mapa de historias de usuarios
 
 ## Cuadro de objetos aplicando la metodología OOUX
