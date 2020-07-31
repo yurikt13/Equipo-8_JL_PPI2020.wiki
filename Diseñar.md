@@ -16,13 +16,12 @@
 </td>
 <td>
 
-**Dado** a que ingresa un usuario nuevo
+**1.** Ofrecerle al usuario todos los servicios disponibles.
 
-**Y** le interesa el aplicativo web
+**2.** El usuario puede acceder  de forma más fácil a los servicios disponibles.
 
-**Cuando** inicie podrá registrase
-
-**Entonces** podrá acceder a todos los servicios que ofrece el sistema.</td>
+**3.** El usuario le puede dar un mejor cuidado a su planta.
+</td>
 </tr>
 
 <tr>
@@ -36,13 +35,12 @@
 </td>
 <td>
 
-**Dado** a que hay muchos usuarios que quieren compartir sus experiencias 
+**1.** Ofrecer mi opinión para contribuir a la necesidad de los demás.
 
-**Y** es válido aceptar y opinar
+**2.** Visualizar las opiniones y recomendaciones de los demás.
 
-**Cuando** se inicie la plataforma este podrá acceder a la página principal y al foro
+**3.** Se deben ver las opiniones de todos, así se retroalimentan según las experiencias de cada uno.
 
-**Entonces** podremos compartir nuestras opiniones con los demás usuarios para así retroalimentarnos y ofrecer un mejor cuidado y desarrollo a nuestra planta.
 </td>
 </tr>
 
@@ -57,13 +55,11 @@
 </td>
 <td>
 
-**Dado** los usuarios registrados tienen acceso a varios servicios
+**1.** Ofrece una mayor comodidad al momento de revisar el progreso de la planta.
 
-**Y** es derecho de ellos usarlos
+**2.** Los usuarios pueden tener un mejor control en el cuidado de sus plantas
 
-**Cuando** se inicie la plataforma el usuario podrá acceder al calendario
-
-**Entonces** podrá revisar el progreso de la planta al paso de los días.
+**3.** Los usuarios pueden conocer los días de riego para sus plantas.
 </td>
 </tr>
 
@@ -78,14 +74,13 @@
 </td>
 <td>
 
-**Dado** a que el usuario está registrado
+**1.**  Verificar que el usuario ya esté registrado.
 
-**Y** vea los beneficios que ofrece 
+**2.** Verificar que el usuario ingresado esté correcto.
 
-**Cuando** ingrese al aplicativo web podrá utilizar esos beneficios   
+**3.** verificar que la contraseña ingresada esté correcta.
 
-**Entonces** podrá cuidar de su planta de una manera óptima y segura  
-</td>
+**4.** Permitir que el usuario ingrese al sistema de forma rápida y eficaz.</td>
 </tr>
 
 <tr>
@@ -99,14 +94,11 @@
 </td>
 <td>
 
-**Dado** a que los usuarios registrados tienen acceso a varios servicios
+**1.** Verificar que el usuario ya esté registrado.
 
-**Y** es derecho de ellos usarlos
+**2.** Comprobar que el usuario ingrese al sistema.
 
-**Cuando** se inicie la plataforma el usuario podrá acceder a la sección de recordatorios
-
-**Entonces** podrá ingresar una planta nueva la cual el sistema según la programación que le de, le recordará cuidarla.
-</td>
+**3.** Comprobar que los nuevos cambios que el usuario ingrese se guarden exitosamente.</td>
 </tr>
 
 </table>
