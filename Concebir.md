@@ -60,8 +60,8 @@ bangtantaejunk@gmail.com</td>
 </tr>
 
 <tr>
-<td>Hackers</td>
 <td>Hacker</td>
+<td>Hackers</td>
 <td>Alta</td>
 <td>Comúnmente no hay</td>
 <td>Descubrir alguna vulnerabilidad en el sistema para así poder atacar.</td>
