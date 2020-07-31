@@ -7,7 +7,7 @@
 
 <tr>
 <td>
-Yo **como** usuario nuevo
+Yo  **como** usuario nuevo
 
 **Quiero** registrarme
 
