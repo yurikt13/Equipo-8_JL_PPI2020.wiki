@@ -8,7 +8,9 @@
 <tr>
 <td>
 Yo **como** usuario nuevo
+
 **Quiero** registrarme
+
 **Para** acceder a todos los servicios que me ofrece el sistema.
 </td>
 <td>
