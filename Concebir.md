@@ -29,8 +29,8 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 </tr>
 
 <tr>
-<td>Usuarios</td>
 <td>Usuario</td>
+<td>Usuarios</td>
 <td>Alta</td>
 <td></td>
 <td>Hacer un buen uso del aplicativo y utilizar de forma habitual.</td>
