@@ -33,7 +33,7 @@ El desconocimiento en el cuidado de las plantas es una problemática social muy 
 <td>Usuarios</td>
 <td>Alta</td>
 <td></td>
-<td>Hacer un buen uso del aplicativo y utilizar de forma habitual.</td>
+<td>Hacer un buen uso del aplicativo y utilizarlo de forma habitual.</td>
 <td>No es necesario que tenga algún conocimiento sobre las plantas como por ejemplo: ¿Qué necesitan para crecer?, ¿Con qué frecuencia se les hecha agua? y ¿Cada cuanto les debe cambiar de lugar?, debido a que la aplicación se los va a adquirir.</td>
 <td>Usuario que va a hacer uso del aplicativo web</td>
 <td>Disponibilidad dependiente del usuario</td>
