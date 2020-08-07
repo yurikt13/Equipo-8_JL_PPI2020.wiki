@@ -1,8 +1,12 @@
 # Historias de usuarios y criterios de aceptación
 <table>
 <tr>
-<td>Historias de usuarios</td>
-<td>Criterios de aceptación</td>
+<td>
+
+**Historias de usuarios**</td>
+<td>
+
+**Criterios de aceptación**</td>
 </tr>
 
 <tr>
