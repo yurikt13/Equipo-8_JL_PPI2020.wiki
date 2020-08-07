@@ -51,15 +51,15 @@
 
 **Quiero** acceder al recordatorio
 
-**Para** revisar el progreso de la planta al paso de los días
+**Para** establecer alarmas a mis plantas.
 </td>
 <td>
 
-**1.** Ofrece una mayor comodidad al momento de revisar el progreso de la planta.
+**1.** Configurar una o más alarmas a una planta.
 
-**2.** Los usuarios pueden tener un mejor control en el cuidado de sus plantas
+**2.** Establecer la fecha, la hora, el tipo de cuidado y cada cuanto quiere que suene la alarma.
 
-**3.** Los usuarios pueden conocer los días de riego para sus plantas.
+**3.** Los usuarios pueden añadir, eliminar, activar o desactivar una alarma.
 </td>
 </tr>
 
@@ -70,7 +70,7 @@
 
 **Quiero** acceder a mi cuenta
 
-**Para** revisar mi progreso.
+**Para** visualizar el progreso de alguna de mis plantas.
 </td>
 <td>
 
@@ -80,7 +80,7 @@
 
 **3.** verificar que la contraseña ingresada esté correcta.
 
-**4.** Permitir que el usuario ingrese al sistema de forma rápida y eficaz.</td>
+**4.** Permitir que el usuario ingrese al sistema de forma rápida y eficaz. Y pueda acceder para ver el progreso de sus plantas.</td>
 </tr>
 
 <tr>
