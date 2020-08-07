@@ -182,22 +182,14 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 
 <tr>
 <td>Patricia Elena Cano López</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-
-<tr>
 <td>Ama de casa</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-
-<tr>
 <td>Porque se aprende más cada día a ser responsable de tener algo propio y a su cuidado</td>
+<td>Yo soy el público y me serviría para tener más información sobre cuidar las plantas</td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
@@ -205,7 +197,15 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 </tr>
 
 <tr>
-<td>Yo soy el público y me serviría para tener más información sobre cuidar las plantas</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
 <td></td>
 <td></td>
 <td></td>
