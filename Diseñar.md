@@ -143,3 +143,66 @@
 
 # Prototipo de alta fidelidad
 https://marvelapp.com/prototype/2474255g
+
+
+
+## 5. Validación con los usuarios
+<table>
+<tr>
+<td>
+
+**Nombre del usuario**</td>
+<td>
+
+**Cargo**</td>
+<td>
+
+**¿Por qué es importante y útil la idea del proyecto?**</td>
+<td>
+
+**¿Cuál es su público (a quien le servirá)?**</td>
+<td>
+
+**Firma**</td>
+</tr>
+
+<tr>
+<td>Patricia Elena Cano López</td>
+<td>Ama de casa</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>Juan Camilo Vertel Romero</td>
+<td>Usuario</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
