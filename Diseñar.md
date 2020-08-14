@@ -143,10 +143,10 @@
 
 # Prototipo de alta fidelidad
 https://marvelapp.com/prototype/2474255g
+<br>
 
 
-
-## 5. Validación con los usuarios
+# Validación con los usuarios
 <table>
 <tr>
 <td>
