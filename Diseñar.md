@@ -158,14 +158,16 @@ https://marvelapp.com/prototype/2474255g
 **Cargo**</td>
 <td>
 
-**¿Por qué es importante y útil la idea del proyecto?**</td>
+**¿Es clara la forma cómo el prototipo soluciona el problema?**</td>
 <td>
 
-**¿Cuál es su público (a quien le servirá)?**</td>
+**¿Que sugerencias tiene? ¿Es fácil de usar?**</td>
 <td>
 
 **Firma**</td>
 </tr>
+
+
 
 <tr>
 <td>Patricia Elena Cano López</td>
