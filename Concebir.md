@@ -173,11 +173,21 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 ## 5. Validación con los usuarios
 <table>
 <tr>
-<td>Nombre del usuario</td>
-<td>Cargo</td>
-<td>¿Por qué es importante y útil la idea del proyecto?</td>
-<td>¿Cuál es su público (a quien le servirá)?</td>
-<td>Firma</td>
+<td>
+
+**Nombre del usuario**</td>
+<td>
+
+**Cargo**</td>
+<td>
+
+**¿Por qué es importante y útil la idea del proyecto?**</td>
+<td>
+
+**¿Cuál es su público (a quien le servirá)?**</td>
+<td>
+
+**Firma**</td>
 </tr>
 
 <tr>
