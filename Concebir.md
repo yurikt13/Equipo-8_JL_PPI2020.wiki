@@ -181,14 +181,15 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 **Cargo**</td>
 <td>
 
-**¿Es clara la forma cómo el prototipo soluciona el problema?**</td>
+**¿Por qué es importante y útil la idea del proyecto?**</td>
 <td>
 
-**¿Que sugerencias tiene? ¿Es fácil de usar?**</td>
+**¿Cuál es su público (a quien le servirá)?**</td>
 <td>
 
 **Firma**</td>
 </tr>
+
 
 <tr>
 <td>Patricia Elena Cano López</td>
