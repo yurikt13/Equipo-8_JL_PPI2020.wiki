@@ -189,10 +189,10 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Juan Camilo Vertel Romero</td>
+<td>Usuario</td>
+<td>Es importante para tener en cuenta que cuidar una planta es algo más difícil de lo que parece, y útil para saber manejar dicho cuidado.</td>
+<td>Su público es para todas las personas pero como tal para aquellas que quieran tener un mejor cuidado con sus plantas y estar más informado al respecto de cómo proceder con dicho cuidado, como para jóvenes y niños que no tienen un conocimiento muy específico de como cuidar sus plantas.</td>
 <td></td>
 </tr>
 
