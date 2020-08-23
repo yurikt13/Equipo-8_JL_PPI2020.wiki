@@ -208,18 +208,18 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Patricia Monroy Bautista</td>
+<td>Ama de casa</td>
+<td>Porque así las personas que nos gusta las plantas en el hogar podemos saber más de ellas y brindarles un mejor cuidado.</td>
+<td>Son muchas las personas que nos gusta las plantas, en la casa, la oficina, los puestos de trabajos, casi todos tenemos una planta que cuidar.</td>
 <td></td>
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Brayan Valencia Sánchez</td>
+<td>Estudiante</td>
+<td>La importancia que me da a entender este proyecto, es cada día preocuparnos por nuestro ambiente, como lo estamos cuidando socialmente, además es útil para una mejor sana convivencia en nuestra vida cotidiana.</td>
+<td>Este proyecto va dirigido a todas las personas que hacen un bien por esta sociedad, siendo concientes que podemos cuidar nuestro planeta de manera que nos servirá a nosotros mismos para un cuidado mejor.</td>
 <td></td>
 </tr>
 
