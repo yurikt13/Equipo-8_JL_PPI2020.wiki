@@ -186,16 +186,16 @@ https://marvelapp.com/prototype/2474255g
 </tr>
 
 <tr>
-<td></td>
-<td></td>
+<td>Patricia Monroy Bautista</td>
+<td>Ama de casa</td>
 <td></td>
 <td></td>
 <td></td>
 </tr>
 
 <tr>
-<td></td>
-<td></td>
+<td>Brayan Valencia Sánchez</td>
+<td>Estudiante</td>
 <td></td>
 <td></td>
 <td></td>
