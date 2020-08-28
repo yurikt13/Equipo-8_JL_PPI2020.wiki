@@ -180,8 +180,8 @@ https://marvelapp.com/prototype/2474255g
 <tr>
 <td>Juan Camilo Vertel Romero</td>
 <td>Usuario</td>
-<td></td>
-<td></td>
+<td>Claro que sí es clara y muy eficaz.</td>
+<td>No tengo ninguna sugerencia ya que a mí parecer no he visto ningún error o algo que me discutes como tal, y es súper fácil de usar y muy didáctica.</td>
 <td></td>
 </tr>
 
