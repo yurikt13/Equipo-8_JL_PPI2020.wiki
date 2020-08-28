@@ -172,7 +172,7 @@ https://marvelapp.com/prototype/2474255g
 <tr>
 <td>Patricia Elena Cano López</td>
 <td>Ama de casa</td>
-<td>Si es clara porque me ayuda a saber los cuidados que nececita mi planta y me ayuda a tener un orden de tiempo el cual es muy útil para el cuidado de mis plantas.</td>
+<td>Si es clara porque me ayuda a saber los cuidados que necesita mi planta y me ayuda a tener un orden de tiempo el cual es muy útil para el cuidado de mis plantas.</td>
 <td>No tengo ninguna sugerencia y es fácil de usar.</td>
 <td></td>
 </tr>
