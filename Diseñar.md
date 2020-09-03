@@ -202,8 +202,8 @@ https://marvelapp.com/prototype/2474255g
 </tr>
 
 <tr>
-<td></td>
-<td></td>
+<td>Gloria González</td>
+<td>Profesora</td>
 <td></td>
 <td></td>
 <td></td>
