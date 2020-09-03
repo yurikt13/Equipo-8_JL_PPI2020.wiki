@@ -224,10 +224,10 @@ El usuario puede dar recomendaciones, compartiendo sus experiencias, generando a
 </tr>
 
 <tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Gloria Gonzalez</td>
+<td>Profesora</td>
+<td>Porque me ayuda a estar más pendiente de las plantas que tengo y me permite ser más organizada en su cuidado.</td>
+<td>Personas interesadas en las plantas.</td>
 <td></td>
 </tr>
 </table>
