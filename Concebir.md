@@ -1,7 +1,7 @@
 # PACHAMAMA
 
 ## 1. Diagrama espina de pescado
-![diagrama de espina de pescado](https://https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/espina%20de%20pescado%20off.pngraw=true)
+![diagrama de espina de pescado](https://https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/espina%20de%20pescado%20off.png?
 <br>
 
 ## 2. Declaración situación problema
