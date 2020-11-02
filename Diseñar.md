@@ -109,7 +109,9 @@
 <br>
 
 # Mapa de historias de usuarios
-![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Diagrama%20de%20espina%20de%20pescado.png?raw=true)
+![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/mapa%20de%20historia%20de%20usuario1.png?raw=true)
+![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/mapa%20de%20historia%20de%20usuario2.png?raw=true)
+
 <br>
 
 # Cuadro de objetos aplicando la metodología OOUX
