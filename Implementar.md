@@ -27,10 +27,18 @@ https://drive.google.com/file/d/1aJkVwb8vn1u27680bHrbKB3jFtdaxaRy/view?usp=shari
 # Modelo lógico
 ![dataBase](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/database.PNG?raw=true)
 <br>
+<br>
+<br>
 ![table1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table1.PNG?raw=true)
+<br>
+<br>
 <br>
 ![table2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table2.PNG?raw=true)
 <br>
+<br>
+<br>
 ![table3](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table3.PNG?raw=true)
+<br>
+<br>
 <br>
 ![table4](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table4.PNG?raw=true)
