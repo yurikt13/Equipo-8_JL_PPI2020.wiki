@@ -9,7 +9,9 @@ https://drive.google.com/file/d/1aJkVwb8vn1u27680bHrbKB3jFtdaxaRy/view?usp=shari
 <br>
 
 # Inventario de servicios
-![Flujo de tareas1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas1.png?raw=true)
+![Inventario de servicios1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/servicio1.PNG?raw=true)
+![Inventario de servicios2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/servicio2.PNG?raw=true)
+![Inventario de servicios3](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/servicio3.PNG?raw=true)
 <br>
 
 # Modelo lógico
