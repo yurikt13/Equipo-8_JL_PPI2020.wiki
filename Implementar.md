@@ -4,7 +4,7 @@ https://drive.google.com/file/d/1uxa5KroS_cdEKCLJ8c97I5giWnP-ZWtN/view?usp=shari
 <br>
 
 # Modelo relacional
-https://drive.google.com/file/d/1aJkVwb8vn1u27680bHrbKB3jFtdaxaRy/view?usp=sharing
+![Modelo relacional](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/modeloRelacional.png?raw=true)
 <br>
 <br>
 
@@ -25,20 +25,24 @@ https://drive.google.com/file/d/1aJkVwb8vn1u27680bHrbKB3jFtdaxaRy/view?usp=shari
 <br>
 
 # Modelo lógico
-![dataBase](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/database.PNG?raw=true)
+![dataBase](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/database.png?raw=true)
 <br>
 <br>
 <br>
-![table1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table1.PNG?raw=true)
+![tableUsuario](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/tabla_usuario.png?raw=true)
 <br>
 <br>
 <br>
-![table2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table2.PNG?raw=true)
+![tableAlarma](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/tabla_alarma.png?raw=true)
 <br>
 <br>
 <br>
-![table3](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table3.PNG?raw=true)
+![tablePlanta](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/tabla_planta.png?raw=true)
 <br>
 <br>
 <br>
-![table4](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/table4.PNG?raw=true)
+![tableForo](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/tabla_foro.png?raw=true)
+<br>
+<br>
+<br>
+![tablePublicacion](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/tabla_publicacion.png?raw=true)
