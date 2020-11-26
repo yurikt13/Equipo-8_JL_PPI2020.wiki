@@ -109,36 +109,36 @@
 <br>
 
 # Mapa de historias de usuarios
-![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/mapa%20de%20historia%20de%20usuario1.png?raw=true)
-![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/mapa%20de%20historia%20de%20usuario2.png?raw=true)
+![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/imagenes_C1-2/mapa%20de%20historia%20de%20usuario1.png?raw=true)
+![Mapa de historias de usuarios](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/imagenes_C1-2/mapa%20de%20historia%20de%20usuario2.png?raw=true)
 
 <br>
 
 # Cuadro de objetos aplicando la metodología OOUX
-![cuadro de objetos1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/cuadro%20de%20objetos1.png?raw=true)
-![cuadro de objetos2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/cuadro%20de%20objetos2.png?raw=true)
+![cuadro de objetos1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/cuadro%20de%20objetos1.png?raw=true)
+![cuadro de objetos2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/cuadro%20de%20objetos2.png?raw=true)
 <br>
 <br>
 
 
 # Flujo de tareas
-![Flujo de tareas1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas1.png?raw=true)
+![Flujo de tareas1](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/Flujo%20de%20tareas1.png?raw=true)
 <br>
 <br>
 
-![Flujo de tareas2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas2.png?raw=true)
+![Flujo de tareas2](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/Flujo%20de%20tareas2.png?raw=true)
 <br>
 <br>
 
-![Flujo de tareas3](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas3.png?raw=true)
+![Flujo de tareas3](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/Flujo%20de%20tareas3.png?raw=true)
 <br>
 <br>
 
-![Flujo de tareas4](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas4.png?raw=true)
+![Flujo de tareas4](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/Flujo%20de%20tareas4.png?raw=true)
 <br>
 <br>
 
-![Flujo de tareas5](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2/Flujo%20de%20tareas5.png?raw=true)
+![Flujo de tareas5](https://github.com/yurikt13/Equipo-8_JL_PPI2020/blob/master/imagenes_C1-2-3/Flujo%20de%20tareas5.png?raw=true)
 <br>
 <br>
 
