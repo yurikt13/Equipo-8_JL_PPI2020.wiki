@@ -190,8 +190,8 @@ https://marvelapp.com/prototype/2474255g
 <tr>
 <td>Patricia Monroy Bautista</td>
 <td>Ama de casa</td>
-<td></td>
-<td></td>
+<td>Es muy clara debido a que nos muestra cómo nos ayuda a solucionar ese problema de olvidarnos de nuestras plantitas.</td>
+<td>Me pareció fácil de usar, es sencilla entonces no hay complicaciones en nada.</td>
 <td></td>
 </tr>
 
@@ -206,8 +206,8 @@ https://marvelapp.com/prototype/2474255g
 <tr>
 <td>Gloria González</td>
 <td>Profesora</td>
-<td></td>
-<td></td>
+<td>Es clara</td>
+<td>Se ve que es bastante útil y fácil de usar, no tengo sugerencias al respecto.</td>
 <td></td>
 </tr>
 </table>
