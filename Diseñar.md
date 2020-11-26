@@ -198,8 +198,8 @@ https://marvelapp.com/prototype/2474255g
 <tr>
 <td>Brayan Valencia Sánchez</td>
 <td>Estudiante</td>
-<td></td>
-<td></td>
+<td>¡Me parece una excelente forma de buscar nuevos medios para mejorar cada día el planeta! y así cuidar nuestro entorno tanto en la sociedad que estamos viviendo, para así algún día ser más consecuente de lo que hace y así ejercer un gran cambio como cuidar un medio ambiente.</td>
+<td>Por el momento veo una gran cambio con este proyecto ojalá no retrocedan y sigan haciendo lo que les gusta para así algún día disfrutar de un ambiente más sano.</td>
 <td></td>
 </tr>
 
